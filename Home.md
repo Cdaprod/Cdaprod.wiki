@@ -29,8 +29,8 @@ If you're new to Markdown, don't worry! Here are some of the essential syntax el
 Headers: Use #, ##, or ### followed by a space to create headings
 Emphasis: Surround text with * or _ to create italics or bold
 Lists: Start each line with - or * to create unordered lists, or use numbers for ordered lists
-Links: Use [link text](URL) to create hyperlinks
-Images: Use ![alt text](URL) to insert images
+Links: Use ‘[link text](URL)’ to create hyperlinks
+Images: Use ‘![alt text](URL)’ to insert images
 Code: Surround code with backticks (`) for inline code or triple backticks for code blocks
 My Favorite Markdown Resources
 
